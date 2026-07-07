@@ -1,0 +1,6 @@
+{
+  "name": "Retro Music Client",
+  "description": "Retro music player featuring interactive cassette mechanics, analog VU meters, and a localized community hub.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
